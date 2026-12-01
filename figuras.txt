@@ -1,0 +1,33 @@
+dim 20 20 20
+
+# Paredes
+putbox 4 15 2 11 4 14 1 0.8 0.2 1
+
+# Porta
+cutbox 8 11 2 7 3 4
+
+# Janelas
+cutbox 5 7 6 9 3 4
+cutbox 12 14 6 9 3 4
+
+# Telhado
+putbox 3 16 11 13 3 15 1 0 0 1
+
+# Chamine
+putbox 12 14 13 17 11 13 0.4 0.4 0.4 1
+
+# Detalhes com voxels
+putvoxel 8 8 2 0.2 0.1 0 1
+putvoxel 11 8 2 0.2 0.1 0 1
+
+# Esfera decorativa
+putsphere 10 15 10 1 1 1 0 1
+
+# Recorte esférico
+cutsphere 10 15 10 0
+
+# Elipsoide decorativo
+putellipsoid 10 14 10 2 1 2 0 0 1 1
+
+# Recorte de elipsoide
+cutellipsoid 10 14 10 1 1 1
